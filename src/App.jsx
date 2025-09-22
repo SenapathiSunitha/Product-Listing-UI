@@ -114,7 +114,7 @@ export default function App() {
                         <button className="mt-4 font-bold text-white border-b-2 border-white text-sm sm:text-base">SHOP NOW</button>
                     </div>
                     <img 
-                        src="./shoe.png.png" 
+                        src="/shoe.png" 
                         alt="Adidas Running Shoe" 
                         className="absolute right-2 sm:right-8 top-1/2 transform -translate-y-1/2 w-32 h-16 sm:w-64 sm:h-32 lg:w-96 lg:h-48"
                         style={{
